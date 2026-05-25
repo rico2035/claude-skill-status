@@ -1,20 +1,19 @@
-# macOS
+# OS junk
 .DS_Store
-
-# Windows
 Thumbs.db
-desktop.ini
 
-# Editors
+# Editor caches
 .vscode/
 .idea/
 *.swp
-*~
+*.swo
 
-# Node (in case anyone adds tooling later)
-node_modules/
+# Secrets (defense in depth — the skill ships none)
 .env
 .env.local
+.env.*.local
+*.pem
+*.key
 
-# OS junk
+# Logs
 *.log
